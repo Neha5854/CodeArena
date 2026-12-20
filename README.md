@@ -15,10 +15,14 @@ CodeArena is a full-stack online coding platform where users can practice progra
 - Dashboard with submission statistics and problem-solving progress.
 - Responsive user interface with light and dark themes.
 ## Screenshots
-
 ### Home Page
+![CodeArena Home Page](Screenshots/home.png)
 
-![CodeArena Home Page](screenshots/home.png)
+### Coding Editor
+![CodeArena Editor](Screenshots/editor.png)
+
+### User Dashboard
+![CodeArena Dashboard](Screenshots/dashboard.png)
 
 ## Tech Stack
 
