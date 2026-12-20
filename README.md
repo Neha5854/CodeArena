@@ -14,6 +14,11 @@ CodeArena is a full-stack online coding platform where users can practice progra
 - Background submission processing using Redis and BullMQ.
 - Dashboard with submission statistics and problem-solving progress.
 - Responsive user interface with light and dark themes.
+## Screenshots
+
+### Home Page
+
+![CodeArena Home Page](screenshots/home.png)
 
 ## Tech Stack
 
